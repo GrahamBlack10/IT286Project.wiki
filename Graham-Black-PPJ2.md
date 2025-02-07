@@ -3,7 +3,8 @@ Tasks:
 * Starting making Level 1 in Unity 3h
 * Research 1h
 * Adding Materials 1h
-* Total Hours/Minutes: 5h
+
+Total Hours/Minutes: 5h
 
 ***
 
