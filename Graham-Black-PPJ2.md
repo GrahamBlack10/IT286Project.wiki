@@ -30,4 +30,4 @@ This is the Second half of Level 1
 * Creating Level 2
 * Adding a Transition Between Levels 1 and 2
 * Adding details to the Levels
-* Adding player and enemies to level when done
+* Adding player and enemies to the level when done
