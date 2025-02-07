@@ -7,7 +7,7 @@ Tasks:
 
 ***
 
-In week 4, I created the unity project in unity and researched what design I wanted to incorporate. I also used this time to look at different assets in the Unity Asset store to get some ideas of what I wanted to use in the future. I first picked out a background to go with them and then created a basic Level 1 with simple blocks. This design will probably be changed in the future but I started with an outline of what I wanted the map to look like. I then sent it to my teammates and got their responses on what I could do and anything that I could change. I made some changes by adding material to the platforms and floor to make it look more like a game and make the floor look more like lava. I also made a document to collect the citations of all the work I use.
+In week 4, I created the unity project in unity and researched what design I wanted to incorporate. I also used this time to look at different assets in the Unity Asset store to get some ideas of what I wanted to use in the future. I first picked out a background to go with them and then created a basic Level 1 with simple blocks. This design will probably be changed in the future but I started with an outline of what I wanted the map to look like. I then sent it to my teammates and got their responses on what I could do and anything that I could change. I made some changes by adding material to the platforms and floor to make it look more like a game and make the floor look more like lava. I also made a document to collect the citations of all the work I use. I ran into some difficulties in using the materials but found a way to add them to the platforms. There are no milestones due.
 
 
 ***
