@@ -29,6 +29,7 @@ This is the Second half of Level 2 where you go to the next level.
 ***
 
 ### Looking Ahead:
+* Adding Transition
 * Adding details
-* Planning the next items to get done.
+* Planning the next items to get done
 * Debugging
