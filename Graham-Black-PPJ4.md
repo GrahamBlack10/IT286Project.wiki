@@ -25,6 +25,20 @@ https://github.com/user-attachments/assets/46c1ee39-6dff-4d56-a8bd-d40f2beba223
 
 Quick video showing off the portal I created and the transition working in action.
 
+<img width="921" alt="Screenshot 2025-02-24 145222" src="https://github.com/user-attachments/assets/f04d97f6-e3bf-4841-be5c-4994a438c4ef" />
+
+
+
+
+Enemies added to Level 1.
+
+<img width="959" alt="Screenshot 2025-02-24 145309" src="https://github.com/user-attachments/assets/f24b3cc2-1348-4bb8-a2c6-3e821fcd47dd" />
+
+
+
+Enemies added to Level 2.
+
+
 ***
 
 ### Looking Ahead:
