@@ -11,7 +11,7 @@ Total Hours/Minutes: 5h
 
 In week 6, I created the portal that would take the player to the next level. I started by creating a shader and using the twirl node, I created the portal and used different values to help make the portal look better like strength, speed, and brightness. I then created the functionalities of the portal so that when the player collides with the portal, it would take them to the next level. We had a meeting about our progress with the game and to plan for the upcoming assignments. We planned what we would deliver and what else we needed to get done in the future. Also, I added the starter enemies to the first two levels to make it more like a game. 
 
-Personal Milestone 1 is due this week and I'm going to submit a video showing everything that I said I would do for the first milestone. This video will show my progress on levels 1 and 2 and other aspects of the game that I did.
+Personal Milestone 1 is due this week and I'm going to submit a video showing everything that I said I would do for the first milestone. This video will show my progress on levels 1 and 2 and other aspects of the game that I did and was stated in my contract. 
 
 
 ***
