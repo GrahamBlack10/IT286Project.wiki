@@ -15,7 +15,7 @@ Here is a video of the player using the long range attack.
 
 ### Personal Milestone 1
 
-I submitted a video of the player moving around, jumping, and falling. I also submitted another video of the player doing a close range slash attack.
+I submitted a video of the player moving around, jumping, and falling. I also submitted another video of the player using the close range slash attack multiple times.
 
 ### Looking ahead
 
