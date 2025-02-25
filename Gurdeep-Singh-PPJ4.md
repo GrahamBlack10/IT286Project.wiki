@@ -1,4 +1,4 @@
-# Gurdeep Singh PPJ Week 5
+# Gurdeep Singh PPJ Week 6
 ### Tasks
 * Created a long range attack for the player - 2h 30m
 * Fixed animation bugs with player animation - 1h 30m
