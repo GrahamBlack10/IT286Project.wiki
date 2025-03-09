@@ -18,9 +18,8 @@ Like I said, the major submission for this week is the Alpha build and this subm
 ### Images
 
 
-Photo of the presentation of the Alpha build
-
-Photo of the game built for the Alpha
+Photo of the presentation of the Alpha build and video 
+<img width="959" alt="Screenshot 2025-03-09 115634" src="https://github.com/user-attachments/assets/9161a992-ff0f-47e1-bd87-ac81b23a7bbd" />
 
 
 ***
@@ -28,3 +27,4 @@ Photo of the game built for the Alpha
 ### Looking Ahead:
 * Start creating levels 3 and 4
 * Start creating Basic UI
+* Fixing any issues presented to me by Professor and Teammates
