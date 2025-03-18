@@ -9,7 +9,7 @@ Total Hours/Minutes: 6h
 
 ***
 
-In week 9, I decided to finish with creating the final levels for the game. I started by creating level 3 with more complexity and uniqueness by adding moving platforms. These moving platforms will help the player traverse through the level. I also created the final level which is an easy level where it's mainly a long box where the player will have to defeat the final boss. I added some details to all the levels to make them look better with the pixel theme.
+In week 9, I decided to finish with creating the final levels for the game. I started by creating level 3 with more complexity and uniqueness by adding moving platforms. These moving platforms will help the player traverse through the level. I also created the final level which is an easy level where it's mainly a long box where the player will have to defeat the final boss. I added some details to all the levels to make them look better with the pixel theme. Also for the final level, I added some one-way platforms so that the player doesn't get stuck fighting the final boss.
 
 This week, our Personal Milestone 2 is due on Thursday where I will be submitting a video containing all the stuff in the contract I stated like both final levels complete, the transition between all levels, and the adding of enemies and final boss and the functionality of these enemies will be done by Carlos. The video will showcase all of the work that I've completed towards this milestone.
 
