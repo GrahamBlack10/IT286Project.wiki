@@ -18,9 +18,15 @@ This week, our Personal Milestone 2 is due on Thursday where I will be submittin
 ### Images
 
 
+
+<img width="937" alt="Screenshot 2025-03-18 105839" src="https://github.com/user-attachments/assets/72177a83-dd2b-420e-802e-c431e01e6708" />
+
 Photo of Level 3
 
 
+
+
+<img width="953" alt="Screenshot 2025-03-18 112325" src="https://github.com/user-attachments/assets/4b8a6f89-63d2-407f-bf66-119c73831a89" />
 
 
 Photo of Boss Level
