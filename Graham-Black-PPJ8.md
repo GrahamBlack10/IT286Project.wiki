@@ -36,3 +36,4 @@ Photo of bath Bars in action in the game
 * Create Ability buttons.
 * Creating a Main Menu 
 * Adding Details
+* Preparing for Beta Build
