@@ -12,6 +12,8 @@ Total Hours/Minutes: 5h
 
 In week 12, I decided to start adding details to the game by first adding a main menu to show off our game title. I started by planning and finding the best background and colors to keep with the theme. I then added it all together and added some details to make sure the menu was appealing to look at. I added some buttons like play, which would take you to the first level, options, which would have settings for the game, and quit, which would make you quit out of the game instead of closing the tab. I also made some adjustments to Level 3 based on people wanting more jumps, and Level 3 needed to be more difficult.
 
+This week, the Playtest Report 2 is due, and for this submission, our team will be submitting another playtest like the first one but with different goals.
+
 ***
 ### Images
 
