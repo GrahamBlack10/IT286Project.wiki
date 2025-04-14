@@ -28,4 +28,4 @@ Photo of the end screen
 
 ### Looking Ahead:
 * Creating a Pause Menu
-* Plan any other features
+* Improve my work based on feedback
