@@ -2,11 +2,12 @@
 Tasks:
 * Making the Main Menu with functionalities 3h
 * Adjutsing Level 3 1h
+* Updating Health/Power Bars 1h
 * Planning 1h
 
 
 
-Total Hours/Minutes: 5h
+Total Hours/Minutes: 6h
 
 ***
 
