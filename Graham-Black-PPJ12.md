@@ -16,7 +16,12 @@ This week Personal Milestone 3 is due!!!!!
 ***
 ### Images
 
+<img width="41" alt="Screenshot 2025-04-14 150935" src="https://github.com/user-attachments/assets/bec862d1-991e-4a62-8a85-0c7e77068cac" />
+
+
 Photo of the pause button
+
+<img width="482" alt="Screenshot 2025-04-14 151004" src="https://github.com/user-attachments/assets/09cb2b83-b871-4e5b-bae6-c25656d3c633" />
 
 
 Photo of pause menu
