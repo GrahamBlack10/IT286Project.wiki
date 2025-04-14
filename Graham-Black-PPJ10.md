@@ -10,9 +10,9 @@ Total Hours/Minutes: 5h
 
 ***
 
-In week 12, I decided to start adding details to the game by first adding a main menu to show off our game title. I started by planning and finding the best background and colors to keep with the theme. I then added it all together and added some details to make sure the menu was appealing to look at. I added some buttons like play, which would take you to the first level, options, which would have settings for the game, and quit, which would make you quit out of the game instead of closing the tab. I also made some adjustments to Level 3 based on people wanting more jumps, and Level 3 needed to be more difficult.
+In week 12, I decided to start adding details to the game by first adding a main menu to show off our game title. I started by planning and finding the best background and colors to keep with the theme. I then added it all together and added some details to make sure the menu was appealing to look at. I added some buttons like play, which would take you to the first level, options, which would have settings for the game, and quit, which would make you quit out of the game instead of closing the tab. I also adjusted Level 3 based on people wanting more jumps, and Level 3 needed to be more difficult. Finally, I took some advice from the professor and classmates during my beta build and updated the healthbar to be more pixilated and also made the font for ability unlock easier to see.
 
-This week, the Playtest Report 2 is due, and for this submission, our team will be submitting another playtest like the first one but with different goals.
+This week, the Playtest Report 2 is due, and for this submission, our team will be submitting another playtest like the first one, but with different goals.
 
 ***
 ### Images
@@ -34,6 +34,11 @@ Picture of the options panel
 
 
 Photo of Adjusted Level 3
+
+<img width="497" alt="Screenshot 2025-04-14 150709" src="https://github.com/user-attachments/assets/c37021a7-d410-4717-a16d-912b3e3714db" />
+
+
+Photo of updated Health/Power Bar
 
 ***
 
