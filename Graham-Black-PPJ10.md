@@ -39,7 +39,7 @@ Photo of Adjusted Level 3
 <img width="497" alt="Screenshot 2025-04-14 150709" src="https://github.com/user-attachments/assets/c37021a7-d410-4717-a16d-912b3e3714db" />
 
 
-Photo of updated Health/Power Bar
+Photo of updated Health/Power Bars
 
 ***
 
