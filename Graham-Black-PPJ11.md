@@ -26,9 +26,17 @@ In week 13, I decided that the level needed an ending, so I made an end screen a
 Photo of the end screen
 
 
+https://github.com/user-attachments/assets/a00ebfc0-1f19-4d4e-9ab0-d225e817fe44
 
 
-Video showing both soundtracks and in-game testing of music and audio changer
+https://github.com/user-attachments/assets/8d11b36a-c682-495c-9854-d79f38e1d78e
+
+
+Both soundtracks for the game
+
+<img width="491" alt="Screenshot 2025-04-21 150850" src="https://github.com/user-attachments/assets/c5469122-cd85-488f-a532-1189bfa0e6f3" />
+
+Photo of the Audio Adjuster
 
 
 ***
