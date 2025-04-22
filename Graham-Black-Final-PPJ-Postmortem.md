@@ -1,14 +1,17 @@
 # Graham Black Final PPJ
 
 Tasks:
+
 During the Project, I was responsible for the level and UI design. For the level design, I was responsible for creating 4 levels which would get harder throguth levels 1-3 and the level 4 would be a final boss where there will be a final boss to defeat to complete the game. I also made the portals at the end of each level, where when the player defeats all the enemies, a portal will open and the player will be able to go to the next level. I also designed the UI, where I made a health bar, power bar, ability buttons with cooldown, pause menu, and unlock message for new abilities. Finally, I added some details like a main menu, music, and an end screen.
 
 ***
 Positive:
+
 A lot of things went well while doing this game, and I enjoyed the stuff that I learned, and also learned about working with a group. First off, with technical improvement, I learn a lot about creating a 2d gam, which is one thing that I wanted to do at some point, and this project gave me a reason. I learned more about Unity, UI design, Level design, music, and audio.Pausee menu, and other aspects. I spent time learning and using videos to help me find different aspects to keep adding to the game, and it was really enjoyable. I also learned about creating a game with more than one person. I learned a lot about splitting up work and having to rely on more pieces on other people. I felt like that experience was positive because I was able to learn about creating a game in a bigger project that I would be doing in the future. These aspects that I learn during this project will work for helping me in the future when I create bigger and better games with bigger groups.
 
 ***
 Negatives:
+
 While a lot went well during this project, there were some things that went wrong, and I do agree that no project is perfect. Some difficult things are that we didn't have too much help with making the art match. This means that we didn't dive into creating all assets by hand and instead looked things up, which caused the game to fall apart in the different fields that developers worked on. I feel like, at the end, though we worked together to make it all work. Some challenges I also faced were time. This means that I wanted to add more, but we ran out of time to add anything else. I learned from this that when I create my own games, time won't be an issue. 
 
 ***
