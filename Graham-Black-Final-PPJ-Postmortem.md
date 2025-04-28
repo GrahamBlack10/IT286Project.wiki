@@ -30,4 +30,6 @@ Photo of levels 1-4
 Photo of Main Menu and End Menu
 <img width="782" alt="Screenshot 2025-04-28 152217" src="https://github.com/user-attachments/assets/d51372dd-0e60-4ee4-be80-32bd0a12b002" />
 
+<img width="784" alt="Screenshot 2025-04-28 152159" src="https://github.com/user-attachments/assets/bf30880c-76b6-4eb1-a47d-1f56e1e49bc1" />
+
 
