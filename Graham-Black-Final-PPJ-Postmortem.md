@@ -16,3 +16,18 @@ While a lot went well during this project, there were some things that went wron
 
 ***
 Gallary:
+Photo of levels 1-4
+
+
+
+<img width="788" alt="Screenshot 2025-04-28 151852" src="https://github.com/user-attachments/assets/e8272b71-b0c4-4380-a757-cc8bb7eed834" />
+<img width="785" alt="Screenshot 2025-04-28 151914" src="https://github.com/user-attachments/assets/a3c796e5-77b2-43da-ad83-3187ead0eede" />
+<img width="787" alt="Screenshot 2025-04-28 151951" src="https://github.com/user-attachments/assets/bc8bdd96-84e0-42b8-9789-a9b7c480a9d8" />
+<img width="784" alt="Screenshot 2025-04-28 152020" src="https://github.com/user-attachments/assets/d086c7b1-1fcb-447b-bb55-2fda61cc2c3e" />
+
+
+
+Photo of Main Menu and End Menu
+<img width="782" alt="Screenshot 2025-04-28 152217" src="https://github.com/user-attachments/assets/d51372dd-0e60-4ee4-be80-32bd0a12b002" />
+
+
